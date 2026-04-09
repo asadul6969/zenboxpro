@@ -1,0 +1,69 @@
+body {
+  margin:0;
+  font-family: Arial;
+  background: url('assets/bg.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+/* Loader */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size: 30px;
+  z-index:999;
+}
+
+/* Login */
+#loginBox {
+  margin-top:150px;
+}
+
+/* Glow */
+.glow {
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow:0 0 5px #fff;}
+  to { text-shadow:0 0 20px #ff00ff;}
+}
+
+/* Buttons */
+button {
+  padding:10px 20px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+/* Sections */
+.section {
+  display:none;
+  margin-top:20px;
+}
+
+/* Post */
+.post {
+  background: rgba(0,0,0,0.5);
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1;}
+}
